@@ -1,1 +1,15 @@
-[]
+[
+    {
+        "id": "k3clzwdCMSts9reCoIpZjIJt7Vx7tv8p",
+        "plugin": "copilot",
+        "language": "zh-cn",
+        "version": "4.1.1",
+        "supported_versions": "4.1.1",
+        "title": "Copilot",
+        "description": "Copilot Localization & Tweaks",
+        "hash": "125b64fe125b64fe125b64fe125b64fe",
+        "created_at": "2026-12-04T01:16:27.107Z",
+        "updated_at": "2026-12-04T01:16:27.107Z",
+        "type": "plugin"
+    }
+]
