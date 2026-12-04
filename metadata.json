@@ -11,5 +11,83 @@
         "created_at": "2026-12-04T01:16:27.107Z",
         "updated_at": "2026-12-04T01:16:27.107Z",
         "type": "plugin"
+    },
+    {
+        "id": "EIaGBA7ZVGZnEPLMsxQaGZGQf-4EUrgT",
+        "plugin": "obsidian42-brat",
+        "type": "plugin",
+        "language": "zh-cn",
+        "version": "2.2.0",
+        "supported_versions": "2.2.0",
+        "title": "[zh-tw] BRAT",
+        "description": "BRAT 繁體中文化與微調",
+        "hash": "5ecac28a5ecac28a5ecac28a5ecac28a",
+        "created_at": "2026-12-04T01:17:58.282Z",
+        "updated_at": "2026-12-04T01:17:58.282Z"
+    },
+    {
+        "id": "CHbjyqRjPlwR-RVGlwGPviU2jgHAWbsD",
+        "plugin": "dataview",
+        "type": "plugin",
+        "language": "zh-cn",
+        "version": "0.5.68",
+        "supported_versions": "0.5.68",
+        "title": "[zh-tw] Dataview",
+        "description": "Dataview Localization & Tweaks",
+        "hash": "07af1c7407af1c7407af1c7407af1c74",
+        "created_at": "2026-12-04T01:17:58.283Z",
+        "updated_at": "2026-12-04T01:17:58.283Z"
+    },
+    {
+        "id": "BWPdoVqk3H7GSWslKlAt39dB7PWzTngg",
+        "plugin": "editing-toolbar",
+        "type": "plugin",
+        "language": "zh-cn",
+        "version": "4.1.14",
+        "supported_versions": "4.1.14",
+        "title": "[zh-tw] Editing Toolbar",
+        "description": "Editing Toolbar 繁體中文化與微調",
+        "hash": "03e5f56c03e5f56c03e5f56c03e5f56c",
+        "created_at": "2026-12-04T01:17:58.285Z",
+        "updated_at": "2026-12-04T01:17:58.285Z"
+    },
+    {
+        "id": "qRUeTo0OJDb9B2tY7YH1Jy3634bteTnw",
+        "plugin": "obsidian-excalidraw-plugin",
+        "type": "plugin",
+        "language": "zh-cn",
+        "version": "2.0.0",
+        "supported_versions": "2.22.0",
+        "title": "Excalidraw",
+        "description": "Excalidraw 汉化与微调",
+        "hash": "397d4221397d4221397d4221397d4221",
+        "created_at": "2026-12-04T01:17:58.283Z",
+        "updated_at": "2026-12-04T01:17:58.283Z"
+    },
+    {
+        "id": "ulm_S5NxgPFAFfEkcGujxOT5jui9OFxV",
+        "plugin": "remotely-save",
+        "type": "plugin",
+        "language": "zh-cn",
+        "version": "1.0.1",
+        "supported_versions": "0.5.25",
+        "title": "Remotely Save",
+        "description": "Remotely Save Localization & Tweaks",
+        "hash": "4676f6134676f6134676f6134676f613",
+        "created_at": "2026-12-04T01:17:58.296Z",
+        "updated_at": "2026-12-04T01:17:58.296Z"
+    },
+    {
+        "id": "sgFS9PyivoWGbUjef6yjwgr7p17eVRMg",
+        "plugin": "tray",
+        "type": "plugin",
+        "language": "zh-cn",
+        "version": "1.0.1",
+        "supported_versions": "0.3.5",
+        "title": "Tray",
+        "description": "Tray Localization & Tweaks",
+        "hash": "4cb3f3734cb3f3734cb3f3734cb3f373",
+        "created_at": "2026-12-04T01:17:58.282Z",
+        "updated_at": "2026-12-04T01:17:58.282Z"
     }
 ]
