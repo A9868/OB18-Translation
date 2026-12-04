@@ -1,2 +1,3 @@
 # OB18-Translation
-My Obsidian plugin translations (created by obsidian-i18n)
+
+ai真好用啊
